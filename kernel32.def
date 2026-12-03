@@ -1,0 +1,25 @@
+LIBRARY KERNEL32.dll
+EXPORTS
+GetModuleHandleA
+GetModuleFileNameA
+CreateThread
+Sleep
+VirtualAlloc
+VirtualProtect
+QueryPerformanceCounter
+QueryPerformanceFrequency
+ConvertThreadToFiber
+CreateFiberEx
+SwitchToFiber
+IsThreadAFiber
+CreateFileA
+WriteFile
+CloseHandle
+SetFilePointer
+GetPrivateProfileIntA
+GetLocalTime
+FlushInstructionCache
+GetCurrentProcess
+DisableThreadLibraryCalls
+GetCurrentThreadId
+    GetTickCount64
